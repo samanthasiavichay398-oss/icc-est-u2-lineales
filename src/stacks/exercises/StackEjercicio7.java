@@ -1,3 +1,4 @@
+
 package stacks.exercises;
 
 import java.util.ArrayDeque;
@@ -20,8 +21,21 @@ public class StackEjercicio7 {
         System.out.println("Pila final: " + pila);
         System.out.println("Eliminados: " + eliminados);
 
-        // Caso adicional
-        System.out.println("Pila sin cambios: " + pila);
+        Deque<Integer> otra = new ArrayDeque<>();
+
+        otra.push(3);
+        otra.push(1);
+
+        System.out.println("Eliminados: " + eliminar(otra, 8));
+        System.out.println("Pila sin cambios: " + otra);
+
+        Deque<Integer> otraPila = new ArrayDeque<>();
+
+        otraPila.push(5);
+        otraPila.push(5);
+
+        System.out.println("Eliminados: " + eliminar(otraPila, 5));
+        System.out.println("Pila vacia: " + otraPila);
     }
 
     private int eliminar(Deque<Integer> pila, int buscar) {

@@ -10,13 +10,13 @@ public class StacksEjemplos {
     private int size = 0;
 
     public StacksEjemplos() {
-        runStackEjemplo1();
+        runEjemplo1();
         runEjemplo2();
         runEjemplo3();
         runEjemplo4();
     }
 
-    private void runStackEjemplo1() {
+    private void runEjemplo1() {
         System.out.println("E1 - Stack con arreglo");
 
         stack[size++] = 10;
@@ -28,7 +28,11 @@ public class StacksEjemplos {
         int value = stack[--size];
 
         System.out.println("Saque -> " + value);
-        System.out.println("New Top -> " + stack[size - 1]);
+
+        if (size > 0) {
+            System.out.println("New Top -> " + stack[size - 1]);
+        }
+
         System.out.println("Size -> " + size);
         System.out.println("Capacity -> " + stack.length);
 
@@ -76,11 +80,12 @@ public class StacksEjemplos {
         System.out.println("Pila\t" + stack);
 
         Person p = stack.pop();
-        stack.pop();
+        System.out.println("Saque -> " + p);
 
-        System.out.println(stack.pop());
+        Person p2 = stack.pop();
+        System.out.println("Saque -> " + p2);
 
-        Person p2 = stack.peek();
+        System.out.println("Nuevo Top -> " + stack.peek());
 
         stack.push(p);
 

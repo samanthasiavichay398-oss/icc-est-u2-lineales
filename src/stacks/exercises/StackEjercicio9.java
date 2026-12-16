@@ -1,3 +1,4 @@
+
 package stacks.exercises;
 
 import java.util.ArrayDeque;
@@ -18,15 +19,14 @@ public class StackEjercicio9 {
         System.out.println("Retirado: " + retirar());
         System.out.println("Minimo: " + minimo());
 
+        numeros.clear();
+        minimos.clear();
+
         agregar(4);
         agregar(1);
 
         System.out.println("Retirado: " + retirar());
         System.out.println("Minimo: " + minimo());
-
-        // Caso adicional
-        agregar(3);
-        System.out.println("Nuevo minimo: " + minimo());
     }
 
     private void agregar(int valor) {

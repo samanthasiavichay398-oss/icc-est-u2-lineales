@@ -1,3 +1,4 @@
+
 package stacks.exercises;
 
 import java.util.ArrayDeque;
@@ -19,12 +20,15 @@ public class StackEjercicio6 {
         System.out.println("Original: " + original);
         System.out.println("Copia: " + copia);
 
-        // Caso adicional
         Deque<Integer> otra = new ArrayDeque<>();
         otra.push(5);
         otra.push(5);
 
         System.out.println("Otra copia: " + copiar(otra));
+
+        Deque<Integer> vacia = new ArrayDeque<>();
+
+        System.out.println("Copia vacia: " + copiar(vacia));
     }
 
     private Deque<Integer> copiar(Deque<Integer> original) {

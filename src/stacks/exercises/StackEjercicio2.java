@@ -1,3 +1,4 @@
+
 package stacks.exercises;
 
 import java.util.ArrayDeque;
@@ -11,6 +12,7 @@ public class StackEjercicio2 {
         System.out.println(invertir("Java"));
         System.out.println(invertir("a b"));
         System.out.println(invertir("Hola"));
+        System.out.println("Texto vacio: " + invertir(""));
     }
 
     private String invertir(String texto) {
